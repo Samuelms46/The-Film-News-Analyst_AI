@@ -1,0 +1,19 @@
+# Core LLM / Agent SDK
+google-genai>=0.3.0
+
+# Partner integration (choose based on selected track)
+clickhouse-connect>=0.7.0
+# parallel-sdk  # uncomment if using the Parallel track instead
+
+# Ingestion
+feedparser>=6.0.10
+requests>=2.31.0
+
+# Backend
+fastapi>=0.110.0
+uvicorn>=0.29.0
+python-dotenv>=1.0.1
+pydantic>=2.6.0
+
+# Dev / testing
+pytest>=8.0.0
