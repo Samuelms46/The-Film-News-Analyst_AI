@@ -23,14 +23,14 @@ MEDIA_NETWORKS = {
 # feedparser. Left as TODOs since exact feed paths should be verified
 # directly against each outlet's site (they occasionally change).
 RSS_FEED_URLS: dict[str, str] = {
-    "The Hollywood Reporter": "",  # TODO
-    "Variety": "",  # TODO
-    "Deadline": "",  # TODO
-    "IndieWire": "",  # TODO
-    "Screen Rant": "",  # TODO
-    "MovieWeb": "",  # TODO
-    "Collider": "",  # TODO
-    "CBR": "",  # TODO
+    "The Hollywood Reporter": "https://www.hollywoodreporter.com/feed", 
+    "Variety": "https://www.variety.com/feed",  
+    "Deadline": "https://www.deadline.com/feed",  
+    "IndieWire": "https://www.indiewire.com/feed", 
+    "Screen Rant": "https://www.screenrant.com/feed",  
+    "MovieWeb": "https://www.movieweb.com/feed",  
+    "Collider": "https://www.collider.com/feed",
+    "CBR": "https://www.cbr.com/feed",  #
 }
 
 
